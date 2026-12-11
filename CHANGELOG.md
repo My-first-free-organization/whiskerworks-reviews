@@ -1,4 +1,4 @@
 # Changelog
 
-## Sprint 178
-- reviews: maintenance and dependency updates (2026-12-10 17:37)
+## Sprint 179
+- reviews: maintenance and dependency updates (2026-12-11 07:18)
