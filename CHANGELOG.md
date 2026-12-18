@@ -1,4 +1,4 @@
 # Changelog
 
-## Sprint 191
-- reviews: maintenance and dependency updates (2026-12-18 09:22)
+## Sprint 192
+- reviews: maintenance and dependency updates (2026-12-18 13:32)
